@@ -1,0 +1,33 @@
+{
+  "What is RAG?": {
+    "avg_time_ms": 602.4004697799683,
+    "min_time_ms": 26.160001754760742,
+    "max_time_ms": 5775.3801345825195,
+    "std_time_ms": 1724.3266789117097
+  },
+  "How does the system work?": {
+    "avg_time_ms": 122.74143695831299,
+    "min_time_ms": 24.90401268005371,
+    "max_time_ms": 991.2028312683105,
+    "std_time_ms": 289.4877199232276
+  },
+  "What are embeddings?": {
+    "avg_time_ms": 108.624267578125,
+    "min_time_ms": 26.10492706298828,
+    "max_time_ms": 844.1581726074219,
+    "std_time_ms": 245.17868629658565
+  },
+  "Why is benchmarking important?": {
+    "avg_time_ms": 26.749873161315918,
+    "min_time_ms": 25.95806121826172,
+    "max_time_ms": 27.729034423828125,
+    "std_time_ms": 0.5742837112868123
+  },
+  "overall": {
+    "avg_time_ms": 215.12901186943054,
+    "min_time_ms": 24.90401268005371,
+    "max_time_ms": 5775.3801345825195,
+    "std_time_ms": 911.3949692882902,
+    "total_queries": 40
+  }
+}

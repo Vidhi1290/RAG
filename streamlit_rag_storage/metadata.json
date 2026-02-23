@@ -1,0 +1,7 @@
+{
+  "retrieval_times": [],
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "num_documents": 1,
+  "embedding_dim": 384,
+  "index_type": "FAISS_IndexFlatIP"
+}
